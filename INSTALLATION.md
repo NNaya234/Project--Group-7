@@ -1,15 +1,15 @@
-# ⚙️ Setup & Installation Guide
+# <img src="assets/icons/wrench.svg" alt="Setup icon" width="28" height="28"> Setup & Installation Guide
 
-## 🎯 Current Status
+## <img src="assets/icons/target.svg" alt="Current status icon" width="22" height="22"> Current Status
 
-✅ **Virtual environment created:** `.venv/`  
-✅ **Streamlit installed:** Version 1.50.0  
-✅ **Pytest installed:** For testing  
-✅ **Application ready to run**
+- <img src="assets/icons/check.svg" alt="Check icon" width="16" height="16"> **Virtual environment created:** `.venv/`
+- <img src="assets/icons/check.svg" alt="Check icon" width="16" height="16"> **Streamlit installed:** Version 1.50.0
+- <img src="assets/icons/check.svg" alt="Check icon" width="16" height="16"> **Pytest installed:** For testing
+- <img src="assets/icons/check.svg" alt="Check icon" width="16" height="16"> **Application ready to run**
 
 ---
 
-## 🚀 How to Run the Application
+## <img src="assets/icons/rocket.svg" alt="Rocket icon" width="22" height="22"> How to Run the Application
 
 ### Option 1: Using Run Script (Easiest)
 
@@ -37,17 +37,17 @@ bash run.sh
 
 ---
 
-## 📋 Quick Setup Checklist
+## <img src="assets/icons/clipboard.svg" alt="Checklist icon" width="22" height="22"> Quick Setup Checklist
 
-- ✅ Python 3.14.0 installed
-- ✅ Virtual environment created (`.venv/`)
-- ✅ Streamlit 1.50.0 installed
-- ✅ Pytest installed
-- ✅ Project files ready
+- <img src="assets/icons/check.svg" alt="Check icon" width="16" height="16"> Python 3.14.0 installed
+- <img src="assets/icons/check.svg" alt="Check icon" width="16" height="16"> Virtual environment created (`.venv/`)
+- <img src="assets/icons/check.svg" alt="Check icon" width="16" height="16"> Streamlit 1.50.0 installed
+- <img src="assets/icons/check.svg" alt="Check icon" width="16" height="16"> Pytest installed
+- <img src="assets/icons/check.svg" alt="Check icon" width="16" height="16"> Project files ready
 
 ---
 
-## 🎮 First Time Using the App
+## <img src="assets/icons/monitor.svg" alt="First use icon" width="22" height="22"> First Time Using the App
 
 1. **Run the application:**
    ```bash
@@ -76,7 +76,7 @@ bash run.sh
 
 ---
 
-## 🧪 Running Tests
+## <img src="assets/icons/test-tube.svg" alt="Running tests icon" width="22" height="22"> Running Tests
 
 ```bash
 # Activate virtual environment first (Windows)
@@ -97,7 +97,7 @@ pytest --cov=src tests/
 
 ---
 
-## 📦 Installing Additional Packages
+## <img src="assets/icons/box.svg" alt="Packages icon" width="22" height="22"> Installing Additional Packages
 
 If you need to install more packages:
 
@@ -111,7 +111,7 @@ If you need to install more packages:
 
 ---
 
-## 🔧 Troubleshooting
+## <img src="assets/icons/wrench.svg" alt="Troubleshooting icon" width="22" height="22"> Troubleshooting
 
 ### Issue: "Streamlit not found"
 
@@ -157,7 +157,7 @@ pytest "c:\Users\EBELE NZE\Desktop\Project- Group 7\tests" -v
 
 ---
 
-## 📚 Documentation
+## <img src="assets/icons/book.svg" alt="Documentation icon" width="22" height="22"> Documentation
 
 - **README.md** - Complete documentation
 - **QUICKSTART.md** - Quick start guide
@@ -166,7 +166,7 @@ pytest "c:\Users\EBELE NZE\Desktop\Project- Group 7\tests" -v
 
 ---
 
-## 💡 Pro Tips
+## <img src="assets/icons/lightbulb.svg" alt="Pro tips icon" width="22" height="22"> Pro Tips
 
 1. **Keep the virtual environment activated** when working on the project
 2. **Use relative imports** in your code (already done in this project)
@@ -175,7 +175,7 @@ pytest "c:\Users\EBELE NZE\Desktop\Project- Group 7\tests" -v
 
 ---
 
-## 🔄 Virtual Environment Management
+## <img src="assets/icons/refresh.svg" alt="Environment management icon" width="22" height="22"> Virtual Environment Management
 
 ### Activate Virtual Environment
 
@@ -215,18 +215,18 @@ python -m venv .venv
 
 ---
 
-## 📖 Next Steps
+## <img src="assets/icons/book.svg" alt="Next steps icon" width="22" height="22"> Next Steps
 
-1. ✅ Run the application
-2. ✅ Add some test products
-3. ✅ Try the barcode scanner
-4. ✅ Export data to CSV
-5. ✅ Run the test suite
-6. ✅ Read the full README.md
+1. <img src="assets/icons/check.svg" alt="Check icon" width="16" height="16"> Run the application
+2. <img src="assets/icons/check.svg" alt="Check icon" width="16" height="16"> Add some test products
+3. <img src="assets/icons/check.svg" alt="Check icon" width="16" height="16"> Try the barcode scanner
+4. <img src="assets/icons/check.svg" alt="Check icon" width="16" height="16"> Export data to CSV
+5. <img src="assets/icons/check.svg" alt="Check icon" width="16" height="16"> Run the test suite
+6. <img src="assets/icons/check.svg" alt="Check icon" width="16" height="16"> Read the full README.md
 
 ---
 
-## 🆘 Getting Help
+## <img src="assets/icons/info.svg" alt="Help icon" width="22" height="22"> Getting Help
 
 1. **Check START_HERE.md** for quick reference
 2. **Check README.md** for complete guide
@@ -235,7 +235,7 @@ python -m venv .venv
 
 ---
 
-## ✨ You're All Set!
+## <img src="assets/icons/star.svg" alt="All set icon" width="22" height="22"> You're All Set!
 
 Everything is configured and ready to go. Simply run:
 
@@ -246,4 +246,4 @@ bash run.sh  # macOS/Linux
 
 Then open `http://localhost:8501` in your browser.
 
-**Enjoy using the Inventory Management System! 🎉**
+**Enjoy using the Inventory Management System!**

@@ -1,6 +1,6 @@
 # Quick Start Guide
 
-## 🚀 Get Up and Running in 5 Minutes
+## <img src="assets/icons/rocket.svg" alt="Rocket icon" width="22" height="22"> Get Up and Running in 5 Minutes
 
 ### Step 1: Install Python Packages (1 minute)
 
@@ -30,7 +30,7 @@ The app will open at `http://localhost:8501`
 
 ---
 
-## 📖 First Actions
+## <img src="assets/icons/book.svg" alt="Book icon" width="22" height="22"> First Actions
 
 ### Add Your First Product
 
@@ -67,7 +67,7 @@ The app will open at `http://localhost:8501`
 
 ---
 
-## 🧪 Run Tests
+## <img src="assets/icons/test-tube.svg" alt="Testing icon" width="22" height="22"> Run Tests
 
 ```bash
 # Run all tests
@@ -82,7 +82,7 @@ pytest --cov=src tests/
 
 ---
 
-## 📁 Project Files
+## <img src="assets/icons/folder.svg" alt="Project files icon" width="22" height="22"> Project Files
 
 Key files created:
 
@@ -101,7 +101,7 @@ Key files created:
 
 ---
 
-## 🎯 Common Commands
+## <img src="assets/icons/target.svg" alt="Common commands icon" width="22" height="22"> Common Commands
 
 ```bash
 # Start app
@@ -122,15 +122,15 @@ python setup.py
 
 ---
 
-## 🆘 Need Help?
+## <img src="assets/icons/info.svg" alt="Help icon" width="22" height="22"> Need Help?
 
-- 📖 Read the full [README.md](README.md)
-- 🧪 Check [tests/](tests/) for usage examples
-- 🤝 See [CONTRIBUTING.md](CONTRIBUTING.md) for development guide
+- <img src="assets/icons/book.svg" alt="Documentation icon" width="18" height="18"> Read the full [README.md](README.md)
+- <img src="assets/icons/test-tube.svg" alt="Testing icon" width="18" height="18"> Check [tests/](tests/) for usage examples
+- <img src="assets/icons/handshake.svg" alt="Contribution icon" width="18" height="18"> See [CONTRIBUTING.md](CONTRIBUTING.md) for development guide
 
 ---
 
-## 📊 Features at a Glance
+## <img src="assets/icons/chart.svg" alt="Features icon" width="22" height="22"> Features at a Glance
 
 ✅ Real-time inventory tracking  
 ✅ Automatic low-stock alerts  
@@ -143,4 +143,4 @@ python setup.py
 
 ---
 
-Enjoy using the Inventory Management System! 🎉
+Enjoy using the Inventory Management System!
