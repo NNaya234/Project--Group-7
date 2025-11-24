@@ -1,4 +1,4 @@
-# 📦 Inventory Management System
+# <img src="assets/icons/box.svg" alt="Inventory icon" width="28" height="28"> Inventory Management System
 
 A comprehensive, feature-rich inventory tracking solution built with Python, Streamlit, and SQLite. This system provides real-time stock level monitoring, automated low stock alerts, barcode scanning integration, and data export capabilities—perfect for small to medium-sized businesses and warehouses.
 
@@ -8,7 +8,7 @@ A comprehensive, feature-rich inventory tracking solution built with Python, Str
 
 ---
 
-## 🌟 Features
+## <img src="assets/icons/star.svg" alt="Features icon" width="22" height="22"> Features
 
 ### Core Inventory Management
 - **Product Management:** Add, update, search, and delete products with full details
@@ -47,7 +47,7 @@ A comprehensive, feature-rich inventory tracking solution built with Python, Str
 
 ---
 
-## 📋 Table of Contents
+## <img src="assets/icons/clipboard.svg" alt="Table of contents icon" width="22" height="22"> Table of Contents
 
 - [Installation](#installation)
 - [Quick Start](#quick-start)
@@ -64,7 +64,7 @@ A comprehensive, feature-rich inventory tracking solution built with Python, Str
 
 ---
 
-## 🚀 Installation
+## <img src="assets/icons/rocket.svg" alt="Installation icon" width="22" height="22"> Installation
 
 ### Prerequisites
 - Python 3.8 or higher
@@ -119,7 +119,7 @@ pytest tests/
 
 ---
 
-## 🎯 Quick Start
+## <img src="assets/icons/target.svg" alt="Quick start icon" width="22" height="22"> Quick Start
 
 ### 1. Launch the Application
 
@@ -175,7 +175,7 @@ The application will open in your default web browser at `http://localhost:8501`
 
 ---
 
-## 📁 Project Structure
+## <img src="assets/icons/folder.svg" alt="Project structure icon" width="22" height="22"> Project Structure
 
 ```
 inventory-management-system/
@@ -207,7 +207,7 @@ inventory-management-system/
 
 ---
 
-## 📖 Usage Guide
+## <img src="assets/icons/book.svg" alt="Usage guide icon" width="22" height="22"> Usage Guide
 
 ### Dashboard
 
@@ -270,8 +270,8 @@ View complete history of all stock changes:
 Real-time alert system for inventory issues:
 
 - **Alert Types:**
-  - 🔴 **OUT_OF_STOCK:** Product quantity is 0
-  - 🟡 **LOW_STOCK:** Product below reorder level
+  - <img src="assets/icons/alert-circle.svg" alt="Out of stock icon" width="18" height="18"> **OUT_OF_STOCK:** Product quantity is 0
+  - <img src="assets/icons/alert-triangle.svg" alt="Low stock icon" width="18" height="18"> **LOW_STOCK:** Product below reorder level
 
 - **Alert Features:**
   - Shows product name and current stock
@@ -317,7 +317,7 @@ Real-time alert system for inventory issues:
 
 ---
 
-## 🔌 API Reference
+## <img src="assets/icons/plug.svg" alt="API reference icon" width="22" height="22"> API Reference
 
 ### Database Module (`src/database.py`)
 
@@ -455,7 +455,7 @@ path = CSVExporter.export_products(products, "data/export.csv")
 
 ---
 
-## 🧪 Testing
+## <img src="assets/icons/test-tube.svg" alt="Testing icon" width="22" height="22"> Testing
 
 The project includes comprehensive pytest test suite with 50+ test cases.
 
@@ -557,7 +557,7 @@ export DATABASE_PATH=data/inventory.db
 
 ---
 
-## 📊 Database Schema
+## <img src="assets/icons/chart.svg" alt="Database schema icon" width="22" height="22"> Database Schema
 
 ### Products Table
 
@@ -600,7 +600,7 @@ export DATABASE_PATH=data/inventory.db
 
 ---
 
-## 📊 Barcode Formats
+## <img src="assets/icons/barcode.svg" alt="Barcode formats icon" width="22" height="22"> Barcode Formats
 
 ### Supported Formats
 
@@ -646,7 +646,7 @@ export DATABASE_PATH=data/inventory.db
 
 ---
 
-## 🔧 Troubleshooting
+## <img src="assets/icons/wrench.svg" alt="Troubleshooting icon" width="22" height="22"> Troubleshooting
 
 ### Common Issues
 
@@ -735,7 +735,7 @@ streamlit run app.py --logger.level=debug
 
 ---
 
-## 🤝 Contributing
+## <img src="assets/icons/handshake.svg" alt="Contributing icon" width="22" height="22"> Contributing
 
 Contributions are welcome! Here's how to contribute:
 
@@ -788,7 +788,7 @@ Contributions are welcome! Here's how to contribute:
 
 ---
 
-## 🗺️ Future Enhancements
+## <img src="assets/icons/map.svg" alt="Future enhancements icon" width="22" height="22"> Future Enhancements
 
 Planned features for future releases:
 
@@ -805,7 +805,7 @@ Planned features for future releases:
 
 ---
 
-## 📝 License
+## <img src="assets/icons/file.svg" alt="License icon" width="22" height="22"> License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
 
@@ -825,17 +825,17 @@ copies or substantial portions of the Software.
 
 ---
 
-## 📞 Support
+## <img src="assets/icons/phone.svg" alt="Support icon" width="22" height="22"> Support
 
 For support, questions, or feedback:
 
-- 📧 Email: support@inventorymanagement.com
-- 🐛 Bug Reports: [GitHub Issues](https://github.com/yourusername/inventory-management-system/issues)
-- 💬 Discussions: [GitHub Discussions](https://github.com/yourusername/inventory-management-system/discussions)
+- <img src="assets/icons/mail.svg" alt="Email icon" width="18" height="18"> Email: support@inventorymanagement.com
+- <img src="assets/icons/bug.svg" alt="Bug report icon" width="18" height="18"> Bug Reports: [GitHub Issues](https://github.com/yourusername/inventory-management-system/issues)
+- <img src="assets/icons/chat.svg" alt="Discussions icon" width="18" height="18"> Discussions: [GitHub Discussions](https://github.com/yourusername/inventory-management-system/discussions)
 
 ---
 
-## 🎉 Acknowledgments
+## <img src="assets/icons/star.svg" alt="Acknowledgments icon" width="22" height="22"> Acknowledgments
 
 - Built with [Streamlit](https://streamlit.io) - Amazing web app framework for Python
 - Database: [SQLite](https://www.sqlite.org) - Reliable, embeddable SQL engine

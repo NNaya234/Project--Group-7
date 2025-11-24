@@ -1,6 +1,6 @@
-# 🚀 START HERE - Quick Reference
+# <img src="assets/icons/rocket.svg" alt="Rocket icon" width="28" height="28"> START HERE - Quick Reference
 
-## ⚡ Fastest Way to Get Started
+## <img src="assets/icons/bolt.svg" alt="Fast start icon" width="22" height="22"> Fastest Way to Get Started
 
 ### Windows
 ```bash
@@ -20,7 +20,7 @@ streamlit run app.py
 
 ---
 
-## 📦 What You Have
+## <img src="assets/icons/box.svg" alt="Inventory icon" width="22" height="22"> What You Have
 
 ✅ **Complete Inventory Management System**
 - Real-time stock tracking
@@ -34,7 +34,7 @@ streamlit run app.py
 
 ---
 
-## 📁 Key Files
+## <img src="assets/icons/folder.svg" alt="Key files icon" width="22" height="22"> Key Files
 
 | File | Purpose |
 |------|---------|
@@ -49,7 +49,7 @@ streamlit run app.py
 
 ---
 
-## 🎯 First 5 Steps
+## <img src="assets/icons/target.svg" alt="First steps icon" width="22" height="22"> First 5 Steps
 
 1. **Install packages**
    ```bash
@@ -75,7 +75,7 @@ streamlit run app.py
 
 ---
 
-## 💡 Common Commands
+## <img src="assets/icons/lightbulb.svg" alt="Common commands icon" width="22" height="22"> Common Commands
 
 ```bash
 # Start application
@@ -102,7 +102,7 @@ python setup.py
 
 ---
 
-## 📚 Documentation
+## <img src="assets/icons/book.svg" alt="Documentation icon" width="22" height="22"> Documentation
 
 - **README.md** - Complete guide (2500+ lines)
 - **QUICKSTART.md** - 5-minute setup
@@ -112,7 +112,7 @@ python setup.py
 
 ---
 
-## 🎮 GUI Pages
+## <img src="assets/icons/monitor.svg" alt="GUI pages icon" width="22" height="22"> GUI Pages
 
 1. **Dashboard** - Overview with metrics
 2. **Manage Inventory** - Add/edit products
@@ -124,7 +124,7 @@ python setup.py
 
 ---
 
-## 🧪 Testing
+## <img src="assets/icons/test-tube.svg" alt="Testing icon" width="22" height="22"> Testing
 
 ```bash
 # All tests
@@ -144,7 +144,7 @@ pytest --cov=src tests/
 
 ---
 
-## 📋 Project Structure
+## <img src="assets/icons/clipboard.svg" alt="Project structure icon" width="22" height="22"> Project Structure
 
 ```
 Project/
@@ -181,7 +181,7 @@ Project/
 
 ---
 
-## 🔧 System Requirements
+## <img src="assets/icons/wrench.svg" alt="System requirements icon" width="22" height="22"> System Requirements
 
 - Python 3.8+
 - 50MB disk space
@@ -190,7 +190,7 @@ Project/
 
 ---
 
-## 📞 Need Help?
+## <img src="assets/icons/phone.svg" alt="Support icon" width="22" height="22"> Need Help?
 
 1. **Quick Answer:** Check QUICKSTART.md
 2. **Detailed Help:** Read README.md
@@ -200,7 +200,7 @@ Project/
 
 ---
 
-## 🎓 Learning Path
+## <img src="assets/icons/graduation.svg" alt="Learning path icon" width="22" height="22"> Learning Path
 
 1. Read this file (you are here!)
 2. Run the application: `streamlit run app.py`
@@ -232,7 +232,7 @@ streamlit run app.py
 
 ---
 
-## 📊 Quick Stats
+## <img src="assets/icons/chart.svg" alt="Quick stats icon" width="22" height="22"> Quick Stats
 
 - **Production Code:** 2,000+ lines
 - **Test Code:** 900+ lines
@@ -243,7 +243,7 @@ streamlit run app.py
 
 ---
 
-## 🚀 Ready to Go!
+## <img src="assets/icons/rocket.svg" alt="Ready icon" width="22" height="22"> Ready to Go!
 
 Everything is set up and ready to use. Start with:
 
@@ -255,7 +255,7 @@ Then open http://localhost:8501
 
 ---
 
-## 💬 Pro Tips
+## <img src="assets/icons/chat.svg" alt="Pro tips icon" width="22" height="22"> Pro Tips
 
 1. Use Barcode Scanner for fast inventory updates
 2. Set up meaningful reorder levels for alerts
@@ -265,6 +265,6 @@ Then open http://localhost:8501
 
 ---
 
-**Happy Inventory Managing! 🎉**
+**Happy Inventory Managing!**
 
 *For complete documentation, see README.md*
